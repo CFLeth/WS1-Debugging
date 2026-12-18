@@ -1,0 +1,3 @@
+1. Første bug blev løst ved hjælp af et normalt breakpoint. Vælger en linje i koden, hvor programmet skal pause, og man kan trin for trin se, hvordan programmet opfører sig. Brugte step in i en switch statement, og undersøgte metoden getRandomInteger med evaluate
+2. Anden bug blev løst ved hjælp af condiotional breakpoint. Denne bruges når der er en specifik forudsætning, som man vil undersøge på baggrund af. I dette tilfælde, ville vi have programmet til at stoppe, når hitCount == 3
+3. Tredje bug blev løst ved hjælp af exception breakpoint. Denne bruges til at lave breakpoint i programmet, når man vil se hvad der forårsager en excpetion. I dette tilfælde, blev int y = 11, hvor det kun skulle kunne blive 9
